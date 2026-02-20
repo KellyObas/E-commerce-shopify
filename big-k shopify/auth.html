@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login or create a new account to start shopping.">
+  <title>Login / Register - Big-k shopify</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div class="container">
+        <div>Free shipping on orders over $100</div>
+        <div class="header-top-links">
+          <a href="auth.html">Login</a>
+          <a href="#">Help</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="container">
+        <a href="index.html" class="logo">Big-k shopify</a>
+
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search for products...">
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="header-actions">
+          <a href="auth.html" class="header-action">
+            <span>👤</span>
+            <span>Account</span>
+          </a>
+          <a href="cart.html" class="header-action cart-icon">
+            <span>🛒</span>
+            <span>Cart</span>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="container">
+        <div class="nav-container">
+          <div class="categories-dropdown">
+            <button class="categories-btn">
+              <span>☰</span>
+              <span>Categories</span>
+            </button>
+            <div class="categories-menu">
+              <a href="products.html?category=All%20Categories">All Categories</a>
+              <a href="products.html?category=Electronics">Electronics</a>
+              <a href="products.html?category=Fashion">Fashion</a>
+              <a href="products.html?category=Furniture">Furniture</a>
+              <a href="products.html?category=Sports">Sports</a>
+              <a href="products.html?category=Food">Food & Beverages</a>
+              <a href="products.html?category=Home">Home & Kitchen</a>
+              <a href="products.html?category=Books">Books</a>
+            </div>
+          </div>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">New Arrivals</a></li>
+          </ul>
+
+          <button class="mobile-menu-btn">☰</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <div class="container">
+      <div id="loginContainer" class="auth-container">
+        <h1>Welcome Back</h1>
+        <p>Login to your account to continue shopping</p>
+
+        <form class="auth-form" id="loginForm">
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" required>
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" required>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+              <input type="checkbox">
+              <span style="font-size: 0.875rem;">Remember me</span>
+            </label>
+            <a href="#" style="font-size: 0.875rem; color: var(--primary-color);">Forgot password?</a>
+          </div>
+
+          <button type="submit">Login</button>
+        </form>
+
+        <div class="auth-switch">
+          Don't have an account?
+          <a href="#" onclick="showRegister(); return false;">Create one</a>
+        </div>
+      </div>
+
+      <div id="registerContainer" class="auth-container" style="display: none;">
+        <h1>Create Account</h1>
+        <p>Join Big-k shopify and start shopping today</p>
+
+        <form class="auth-form" id="registerForm">
+          <div class="form-group">
+            <label for="registerName">Full Name</label>
+            <input type="text" id="registerName" required>
+          </div>
+
+          <div class="form-group">
+            <label for="registerEmail">Email Address</label>
+            <input type="email" id="registerEmail" required>
+          </div>
+
+          <div class="form-group">
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" required>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" required>
+          </div>
+
+          <div style="margin-bottom: 20px;">
+            <label style="display: flex; gap: 8px; cursor: pointer; font-size: 0.875rem;">
+              <input type="checkbox" required>
+              <span>I agree to the Terms of Service and Privacy Policy</span>
+            </label>
+          </div>
+
+          <button type="submit">Create Account</button>
+        </form>
+
+        <div class="auth-switch">
+          Already have an account?
+          <a href="#" onclick="showLogin(); return false;">Login</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Big-k shopify</h3>
+          <p>Your trusted online shopping destination for quality products at great prices. Shop with confidence.</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">Deals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>My Account</h3>
+          <ul class="footer-links">
+            <li><a href="auth.html">Login</a></li>
+            <li><a href="#">Order History</a></li>
+            <li><a href="#">Wishlist</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Big-k shopify. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    function showRegister() {
+      document.getElementById('loginContainer').style.display = 'none';
+      document.getElementById('registerContainer').style.display = 'block';
+    }
+
+    function showLogin() {
+      document.getElementById('loginContainer').style.display = 'block';
+      document.getElementById('registerContainer').style.display = 'none';
+    }
+  </script>
+  <script type="module" src="/src/auth-page.ts"></script>
+</body>
+</html>

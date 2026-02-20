@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage your shopping cart.">
+  <title>Shopping Cart - Big-k shopify</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div class="container">
+        <div>Free shipping on orders over $100</div>
+        <div class="header-top-links">
+          <a href="auth.html">Login</a>
+          <a href="#">Help</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="container">
+        <a href="index.html" class="logo">Big-k shopify</a>
+
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search for products...">
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="header-actions">
+          <a href="auth.html" class="header-action">
+            <span>👤</span>
+            <span>Account</span>
+          </a>
+          <a href="cart.html" class="header-action cart-icon">
+            <span>🛒</span>
+            <span>Cart</span>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="container">
+        <div class="nav-container">
+          <div class="categories-dropdown">
+            <button class="categories-btn">
+              <span>☰</span>
+              <span>Categories</span>
+            </button>
+            <div class="categories-menu">
+              <a href="products.html?category=All%20Categories">All Categories</a>
+              <a href="products.html?category=Electronics">Electronics</a>
+              <a href="products.html?category=Fashion">Fashion</a>
+              <a href="products.html?category=Furniture">Furniture</a>
+              <a href="products.html?category=Sports">Sports</a>
+              <a href="products.html?category=Food">Food & Beverages</a>
+              <a href="products.html?category=Home">Home & Kitchen</a>
+              <a href="products.html?category=Books">Books</a>
+            </div>
+          </div>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">New Arrivals</a></li>
+          </ul>
+
+          <button class="mobile-menu-btn">☰</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="breadcrumb">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li>Shopping Cart</li>
+      </ul>
+    </div>
+  </div>
+
+  <main class="cart-page">
+    <div class="container">
+      <h1 style="font-size: 2.5rem; margin-bottom: 40px;">Shopping Cart</h1>
+
+      <div id="emptyCart" class="empty-cart" style="display: none;">
+        <div class="empty-cart-icon">🛒</div>
+        <h2>Your Cart is Empty</h2>
+        <p>Looks like you haven't added anything to your cart yet.</p>
+        <a href="products.html" class="btn btn-primary">Continue Shopping</a>
+      </div>
+
+      <div id="cartContent" class="cart-container">
+        <div class="cart-items">
+          <h2>Cart Items</h2>
+          <div id="cartItems">
+          </div>
+        </div>
+
+        <div class="cart-summary">
+          <h3>Order Summary</h3>
+
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span id="subtotal">$0.00</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Tax (10%):</span>
+            <span id="tax">$0.00</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Shipping:</span>
+            <span id="shipping">$0.00</span>
+          </div>
+
+          <div class="summary-row total">
+            <span>Total:</span>
+            <span id="total">$0.00</span>
+          </div>
+
+          <a href="checkout.html" class="checkout-btn">
+            Proceed to Checkout
+          </a>
+
+          <a href="products.html" style="display: block; text-align: center; margin-top: 15px; color: var(--accent-color);">
+            Continue Shopping
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Big-k shopify</h3>
+          <p>Your trusted online shopping destination for quality products at great prices. Shop with confidence.</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">Deals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>My Account</h3>
+          <ul class="footer-links">
+            <li><a href="auth.html">Login</a></li>
+            <li><a href="#">Order History</a></li>
+            <li><a href="#">Wishlist</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Big-k shopify. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

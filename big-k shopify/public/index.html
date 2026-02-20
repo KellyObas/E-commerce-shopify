@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop the best products online at ShopHub - Your one-stop destination for electronics, fashion, furniture, and more.">
+  <title>ShopHub - Your Premium Online Shopping Destination</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div class="container">
+        <div>Free shipping on orders over $100</div>
+        <div class="header-top-links">
+          <a href="auth.html">Login</a>
+          <a href="#">Help</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <div class="container">
+        <a href="index.html" class="logo">ShopHub</a>
+
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search for products...">
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="header-actions">
+          <a href="auth.html" class="header-action">
+            <span>👤</span>
+            <span>Account</span>
+          </a>
+          <a href="cart.html" class="header-action cart-icon">
+            <span>🛒</span>
+            <span>Cart</span>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="container">
+        <div class="nav-container">
+          <div class="categories-dropdown">
+            <button class="categories-btn">
+              <span>☰</span>
+              <span>Categories</span>
+            </button>
+            <div class="categories-menu">
+              <a href="products.html?category=All%20Categories">All Categories</a>
+              <a href="products.html?category=Electronics">Electronics</a>
+              <a href="products.html?category=Fashion">Fashion</a>
+              <a href="products.html?category=Furniture">Furniture</a>
+              <a href="products.html?category=Sports">Sports</a>
+              <a href="products.html?category=Food">Food & Beverages</a>
+              <a href="products.html?category=Home">Home & Kitchen</a>
+              <a href="products.html?category=Books">Books</a>
+            </div>
+          </div>
+
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">New Arrivals</a></li>
+          </ul>
+
+          <button class="mobile-menu-btn">☰</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Discover Amazing Products</h1>
+          <p>Shop the latest trends in electronics, fashion, home decor, and more. Quality products at unbeatable prices.</p>
+          <a href="products.html" class="btn btn-primary">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Products</h2>
+          <p>Handpicked selection of our best-selling items</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+          <a href="products.html" class="btn btn-outline">View All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: white;">
+      <div class="container">
+        <div class="section-header">
+          <h2>Why Shop With Us</h2>
+          <p>Your satisfaction is our priority</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-top: 40px;">
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 20px;">🚚</div>
+            <h3 style="margin-bottom: 10px;">Free Shipping</h3>
+            <p style="color: var(--text-light);">On orders over $100</p>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 20px;">💳</div>
+            <h3 style="margin-bottom: 10px;">Secure Payment</h3>
+            <p style="color: var(--text-light);">100% secure transactions</p>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 20px;">🔄</div>
+            <h3 style="margin-bottom: 10px;">Easy Returns</h3>
+            <p style="color: var(--text-light);">30-day return policy</p>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 20px;">💬</div>
+            <h3 style="margin-bottom: 10px;">24/7 Support</h3>
+            <p style="color: var(--text-light);">Always here to help</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>ShopHub</h3>
+          <p>Your trusted online shopping destination for quality products at great prices. Shop with confidence.</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">Deals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <ul class="footer-links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>My Account</h3>
+          <ul class="footer-links">
+            <li><a href="auth.html">Login</a></li>
+            <li><a href="#">Order History</a></li>
+            <li><a href="#">Wishlist</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 ShopHub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
